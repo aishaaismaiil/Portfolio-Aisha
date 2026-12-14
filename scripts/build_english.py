@@ -59,8 +59,8 @@ def decorate(source,lang,page):
  else:source=source.replace('<button class="menu"',s+'<button class="menu"',1)
  pt='../'+page if lang=='en' else page;en=page if lang=='en' else 'en/'+page
  source=source.replace('</head>',f'<link rel="alternate" hreflang="pt-PT" href="{pt}"><link rel="alternate" hreflang="en" href="{en}"><link rel="alternate" hreflang="x-default" href="{pt}"></head>')
- source=source.replace('href="style.css"','href="style.css?v=20261214-img"').replace('href="../style.css"','href="../style.css?v=20261214-img"')
- source=source.replace('src="site.js"','src="site.js?v=20261214-img"').replace('src="../site.js"','src="../site.js?v=20261214-img"')
+ source=source.replace('href="style.css"','href="style.css?v=20261214-ord"').replace('href="../style.css"','href="../style.css?v=20261214-ord"')
+ source=source.replace('src="site.js"','src="site.js?v=20261214-ord"').replace('src="../site.js"','src="../site.js?v=20261214-ord"')
  return source
 (root/'en').mkdir(exist_ok=True)
 unknown={}
