@@ -242,3 +242,5 @@ body{background:radial-gradient(900px 520px at 88% -10%,#b9a4ff2b,transparent 60
 @media(hover:hover){.project:hover .preview{object-position:50% 0}}
 
 .project-art.estivemus{background:linear-gradient(135deg,#f3e6d3,#e5c3a3)}
+
+.project-art.shot{padding:0;background:#16121c}.project-art .cover{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%;border-radius:inherit}.caseart.shot{height:auto;aspect-ratio:1040/680;max-width:880px;margin-inline:auto}
